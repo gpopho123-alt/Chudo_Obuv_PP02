@@ -1,0 +1,20 @@
+digraph ER {
+  graph [rankdir=LR, bgcolor="#ffffff", pad="0.25", nodesep="0.55", ranksep="1.1"];
+  node [shape=record, style="filled,rounded", fillcolor="#f0f7f8", color="#4b828a", penwidth=1.5,
+        fontname="DejaVu Sans", fontsize=12, margin="0.12,0.07"];
+  edge [color="#557d88", arrowsize=0.8, penwidth=1.6];
+  roles [label="{roles|id (PK)\lcode\lname\l}"];
+  users [label="{users|id (PK)\llogin\lfull_name\lrole_id (FK)\l}"];
+  products [label="{products|id (PK)\lsku\lcategory\lname\lprice\limage_path\l}"];
+  sizes [label="{sizes|id (PK)\lsize_label\lsort_order\l}"];
+  stock_items [label="{stock_items|id (PK)\lproduct_id (FK)\lsize_id (FK)\lquantity\l}"];
+  orders [label="{orders|id (PK)\luser_id (FK)\lorder_date\lcreated_at\l}"];
+  order_items [label="{order_items|id (PK)\lorder_id (FK)\lproduct_id (FK)\lsize_id (FK)\lquantity\lunit_price\l}"];
+  roles -> users [label="1:N"];
+  users -> orders [label="1:N"];
+  orders -> order_items [label="1:N"];
+  products -> stock_items [label="1:N"];
+  sizes -> stock_items [label="1:N"];
+  products -> order_items [label="1:N"];
+  sizes -> order_items [label="1:N"];
+}

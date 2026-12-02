@@ -1,0 +1,13 @@
+CHUDO OBUV — БЫСТРЫЙ ЗАПУСК БЕЗ POSTGRESQL
+
+1) Откройте папку в VS Code
+2) В терминале PowerShell:
+   py -3 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   .\.venv\Scripts\python.exe main.py
+3) Логины: admin, manager, user, user2 (без пароля).
+4) SQLite база создастся сама в папке data при первом запуске.
+
+ВНИМАНИЕ: ПО ТЗ требуется PostgreSQL или MySQL!
+SQLite — только автономная демоверсия. PostgreSQL-скрипты оставлены в проекте.
+Читайте README.md перед сдачей.

@@ -1,0 +1,3 @@
+# Для автономного режима достаточно Pillow; Tkinter и SQLite входят в Python на Windows.
+Pillow>=10.0,<13
+# Только если включаете PostgreSQL: pip install psycopg2-binary python-dotenv
